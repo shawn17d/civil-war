@@ -1,0 +1,26 @@
+*{
+    background-color: black;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+a{
+    text-decoration: none;
+}
+a:hover{
+    text-decoration: none;
+    color: aqua;
+    font-weight: bold;
+}
+#timeline{
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+}
+#time-list, #events-list{
+    list-style: none;
+    line-height: 2.4;
+}
+#time-list{
+    padding-right: 1.5rem;
+    border-right: 1px solid white;
+}
