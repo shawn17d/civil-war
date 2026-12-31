@@ -10,19 +10,32 @@ body.light{
     color: black;
 }
 a{
+    color: currentColor;
     text-decoration: none;
-    color: white;
 }
 body.light a{
-    color: black;
+    color: currentColor;
+    text-decoration: none;
+}
+.breadcrumbs-a{
+    color: cornflowerblue;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+}
+body.light .breadcrumbs-a{
+    color: teal;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+}
+a:hover{
+    color: cornflowerblue;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
 }
 body.light a:hover{
     color: teal;
-}
-a:hover{
-    text-decoration: none;
-    color: aqua;
-    font-weight: bold;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
 }
 #timeline{
     display: flex;
@@ -40,7 +53,11 @@ a:hover{
     padding-right: 1.5rem;
     border-right: 1px solid currentColor;
 }
-#mainh1{
-    text-align: center;
-    font-weight: bold;
+.event-article{
+    padding-left: 2rem;
+    padding-right: 2rem;
+    font-size: 115%;
+}
+.breadcrumbs{
+    font-size: medium;
 }
