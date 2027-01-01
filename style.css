@@ -17,16 +17,6 @@ body.light a{
     color: currentColor;
     text-decoration: none;
 }
-.breadcrumbs-a{
-    color: cornflowerblue;
-    text-decoration: underline;
-    text-decoration-thickness: 1px;
-}
-body.light .breadcrumbs-a{
-    color: teal;
-    text-decoration: underline;
-    text-decoration-thickness: 1px;
-}
 a:hover{
     color: cornflowerblue;
     text-decoration: underline;
@@ -60,4 +50,25 @@ body.light a:hover{
 }
 .breadcrumbs{
     font-size: medium;
+}
+body.light .breadcrumbs{
+    font-size: medium;
+}
+.breadcrumbs a{
+    color: cornflowerblue;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+}
+body.light .breadcrumbs a{
+    color: teal;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+}
+.event-article img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+figcaption{
+    font-size: smaller;
 }
